@@ -6,3 +6,4 @@
 - **Daksh**: Python, Git/GitHub, C, C++, HTML, CSS
 - **Arushi Chauhan:** Jav, python, ML - tensorflow and scikit
 - **Sharmishtha**: Hardware programming, Unity, C#, ROS, MATLAB, Python 
+- **Deepak Srivatsav**: ML/DL, android, Django
